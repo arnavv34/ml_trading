@@ -1,4 +1,4 @@
-> ML Stock Trend Prediction & BacktestingComplete Architecture, Library & Quantitative ML Guide
+> ML Stock Trend Prediction & Backtesting: Complete Architecture, Library & Quantitative ML Guide
 
 
 Author: Arnavv Sinha  |  Repository: github.com/arnavv34/ml_trading
@@ -106,4 +106,4 @@ Accuracy alone does not measure trading viability—getting 60% of tiny 0.1% day
 
 
 
-> Core Takeaways for Reviewing this project. Why is accuracy ~51–56% instead of 95%? Under Weak-Form Market Efficiency, daily price movements are ~95% stochastic noise; any model claiming 90%+ daily accuracy has future data leakage.2. Why use Sharpe Ratio & Max Drawdown? Even when passive Buy-and-Hold rises in a bull run, filtering low-confidence days cuts Maximum Drawdown nearly in half (e.g., from -25.86% down to -13.32% on NIFTY 50).3. Why keep an offline synthetic mode? If internet access or Yahoo Finance is blocked during a demo, toggling 'Use synthetic data' runs the entire pipeline deterministically offline.
+> Core Takeaways for reviewing this project: Why is accuracy ~51–56% instead of 95%? Under Weak-Form Market Efficiency, daily price movements are ~95% stochastic noise; any model claiming 90%+ daily accuracy has future data leakage.2. Why use Sharpe Ratio & Max Drawdown? Even when passive Buy-and-Hold rises in a bull run, filtering low-confidence days cuts Maximum Drawdown nearly in half (e.g., from -25.86% down to -13.32% on NIFTY 50).3. Why keep an offline synthetic mode? If internet access or Yahoo Finance is blocked during a demo, toggling 'Use synthetic data' runs the entire pipeline deterministically offline.
